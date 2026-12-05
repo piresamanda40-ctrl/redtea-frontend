@@ -1,0 +1,37 @@
+:root {
+  --color-bosque: #173820;
+  --color-salvia: #C8D5B9;
+  --color-crema: #F6F4EC;
+  --color-terracota: #C8794B;
+  --color-texto: #173820;
+  --color-blanco: #FFFFFF;
+
+  --font-principal: 'Roboto', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-principal);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  background-color: var(--color-crema);
+  color: var(--color-texto);
+}
+
+h1, h2, h3 {
+  font-weight: 700;
+  color: var(--color-bosque);
+}
+
+button,
+.btn {
+  font-family: var(--font-principal);
+  font-weight: 500;
+  cursor: pointer;
+}
