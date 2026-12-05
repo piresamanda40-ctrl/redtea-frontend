@@ -1,16 +1,14 @@
-# React + Vite
+# RedTEA — Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web desarrollada con React y Vite para **RedTEA**, una red de apoyo para familias con autismo. Permite explorar y filtrar recursos, iniciar sesión y gestionar el catálogo desde el panel de administración.
 
-Currently, two official plugins are available:
+## Enlaces del proyecto
+- **Web desplegada (Netlify):** https://redtea-frontend.netlify.app
+- **Repositorio Frontend:** https://github.com/piresamanda40-ctrl/redtea-frontend
+- **Repositorio Backend:** https://github.com/piresamanda40-ctrl/redtea-backend
+- **API desplegada (Render):** https://redtea-backend.onrender.com
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Instalación y ejecución en local
+1. Clonar el repositorio:
+   ```bash
+   git clone [https://github.com/piresamanda40-ctrl/redtea-frontend.git](https://github.com/piresamanda40-ctrl/redtea-frontend.git)
